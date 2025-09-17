@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.service-form {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  width: 450px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.service-f-input-controll {
+  display: flex;
+  flex-direction: column;
+}
+.service-f-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.input-valid {
+  border-color: green !important;
+}
+
+.input-error {
+  border-color: red !important;
+}
+
+.service-f-btn {
+  background: #4caf50;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.service-f-btn:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}

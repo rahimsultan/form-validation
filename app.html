@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Progressive Form</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <form class="service-form">
+      <!-- URL -->
+      <div class="service-f-input-controll">
+        <input type="text" class="url-input" placeholder="Enter URL" required />
+      </div>
+
+      <!-- Page Number -->
+      <div class="service-f-input-controll" style="display: none">
+        <select class="page-number-input">
+          <option value="">Select Page</option>
+          <option value="1">Page 1</option>
+          <option value="2">Page 2</option>
+        </select>
+      </div>
+
+      <!-- Message -->
+      <div class="service-f-input-controll" style="display: none">
+        <textarea
+          class="message-input"
+          placeholder="Enter your message"
+        ></textarea>
+      </div>
+
+      <!-- Platform -->
+      <div class="service-f-input-controll" style="display: none">
+        <select class="platform-input">
+          <option value="">Choose platform</option>
+          <option value="facebook">Facebook</option>
+          <option value="twitter">Twitter</option>
+        </select>
+      </div>
+
+      <!-- Name + Email Row -->
+      <div class="service-f-input-row" style="display: none; gap: 10px">
+        <div class="service-f-input-controll">
+          <input type="text" class="name-input" placeholder="Your Name" />
+        </div>
+        <div class="service-f-input-controll">
+          <input type="email" class="email-input" placeholder="Your Email" />
+        </div>
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="service-f-btn" disabled>Submit</button>
+    </form>
+
+    <script src="app.js"></script>
+  </body>
+</html>
